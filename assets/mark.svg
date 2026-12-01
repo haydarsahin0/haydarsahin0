@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="108" height="108" role="img" aria-label="NOTCH ($NTCH) Mark">
+  <rect x="6" y="6" width="244" height="244" rx="44" fill="#F3EDE2" stroke="#D4C9B8" stroke-width="6"/>
+  <path d="M56 56 H200 V105 L166 128 L200 151 V168 H168 V200 H56 Z" fill="#191512"/>
+  <rect x="176" y="176" width="24" height="24" rx="3" fill="#B3261E"/>
+</svg>
